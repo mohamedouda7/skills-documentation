@@ -160,10 +160,18 @@ git branch <branch name>
 ```bash
 git branch -D <branch name>
 ```
-> d for safe deletation
+> d for safe deletion
 
 # To switch between branches
 
 ```bash
 git switch <branch name>
 ```
+
+# To merge two branches 
+
+```bash
+git merge <branch name>
+```
+
+> you should be in the destination branch
