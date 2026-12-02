@@ -148,3 +148,22 @@ git annotate <file name>
 git checkout <commit-hash>
 ```
 > also used to switch between branches.
+
+# To create a new branch
+
+```bash
+git branch <branch name>
+```
+
+# To delete a branch
+
+```bash
+git branch -D <branch name>
+```
+> d for safe deletation
+
+# To switch between branches
+
+```bash
+git switch <branch name>
+```
